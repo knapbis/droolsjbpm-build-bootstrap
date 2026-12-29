@@ -83,7 +83,7 @@
     <version.link.bek.tools.issue-keeper-junit>4.11.1</version.link.bek.tools.issue-keeper-junit>
     <version.net.sf.docbook.docbook-xsl>1.76.1</version.net.sf.docbook.docbook-xsl>
 
-    <version.org.apache.xmlgraphics.commons>1.4</version.org.apache.xmlgraphics.commons>
+    <version.org.apache.xmlgraphics.commons>2.6</version.org.apache.xmlgraphics.commons>
     <version.org.apache.xmlbeans>2.3.0</version.org.apache.xmlbeans>
     <version.org.codehaus.cargo>1.6.2</version.org.codehaus.cargo>
     <version.org.jboss.arquillian.extension.drone>2.0.0.Final</version.org.jboss.arquillian.extension.drone>
@@ -93,7 +93,7 @@
     <version.org.jboss.errai>4.0.0-SNAPSHOT</version.org.jboss.errai>
     <version.org.mortbay.jetty.runner>8.1.7.v20120910</version.org.mortbay.jetty.runner>
     <version.org.picketlink>2.6.0.Final</version.org.picketlink>
-    <version.com.unboundid>2.3.6</version.com.unboundid>
+    <version.com.unboundid>4.0.5</version.com.unboundid>
     <version.com.wordnik.swagger>1.3.10</version.com.wordnik.swagger>
     <version.org.jboss.as>7.2.0.Final</version.org.jboss.as>
     <version.org.jboss.byteman>3.0.1</version.org.jboss.byteman>
@@ -125,7 +125,7 @@
     <version.org.asciidoctor.pdf>1.5.0-alpha.11</version.org.asciidoctor.pdf>
 
     <!-- Downgrade required for Errai Dynamic Bean validation  -->
-    <version.org.hibernate.hibernate-validator>4.1.0.Final</version.org.hibernate.hibernate-validator>
+    <version.org.hibernate.hibernate-validator>6.2.0.Final</version.org.hibernate.hibernate-validator>
     <version.javax.validation>1.0.0.GA</version.javax.validation>
 
     <!-- In community builds productized is false, in product builds it's true to enable branding changes -->
@@ -168,7 +168,7 @@
 
     <version.org.wildfly.swarm>2016.9</version.org.wildfly.swarm>
     <version.net.byte-buddy>1.4.16</version.net.byte-buddy>
-    <version.commons-beanutils>1.9.2</version.commons-beanutils>
+    <version.commons-beanutils>1.11.0</version.commons-beanutils>
     <version.docker-client>3.5.12</version.docker-client>
     <version.arquillian-cube>1.0.0.Alpha15</version.arquillian-cube>
     <version.org.wildfly.arquillian.container>2.0.0.Final</version.org.wildfly.arquillian.container>
@@ -182,7 +182,7 @@
     <version.org.kie.latestFinal.release>6.5.0.Final</version.org.kie.latestFinal.release>
 
     <!-- using undertow for kie server router - same version as it comes with WildFly 10.0.0.Final-->
-    <version.io.undertow.core>1.3.15.Final</version.io.undertow.core>
+    <version.io.undertow.core>2.4.3.Final</version.io.undertow.core>
   </properties>
 
   <repositories>
